@@ -16,11 +16,11 @@ Watcher는 **정해 둔 폴더를 지켜보다가, 새 파일이 생기면 내�
 
 ## 2. 설치
 
-1. [최신 버전 페이지](https://github.com/taeznet/Watcher/releases/latest)에서 **`XO.Watcher-win-Setup.exe`** 를 받아 실행합니다. 관리자 권한은 필요 없습니다.
+1. [최신 버전 페이지](https://github.com/taeznet/Watcher/releases/latest)에서 **`Watcher-win-Setup.exe`** 를 받아 실행합니다. 관리자 권한은 필요 없습니다.
 2. 코드 서명이 아직 없어 "Windows의 PC 보호"(SmartScreen) 창이 뜰 수 있습니다. **추가 정보 → 실행**을 누릅니다.
 3. 설치가 끝나면 바탕 화면과 시작 메뉴에 **Watcher** 바로가기가 생깁니다. 실행하면 창이 열리고, 작업 표시줄 오른쪽 아래(트레이)에도 아이콘이 생깁니다.
 
-프로그램은 `%LOCALAPPDATA%\XO.Watcher`에 설치되고, 규칙과 기록은 `%APPDATA%\watcher`에 따로 저장됩니다. 예전에 `install.ps1`로 설치해 쓰던 PC라면 새 설치본을 처음 실행할 때 옛 실행 파일을 정리하고 자동 시작 등록을 옮깁니다. 규칙과 기록은 그대로 이어집니다.
+프로그램은 `%LOCALAPPDATA%\Watcher`에 설치되고, 규칙과 기록은 `%APPDATA%\watcher`에 따로 저장됩니다. 예전에 `install.ps1`로 설치해 쓰던 PC라면 먼저 트레이의 Watcher를 `종료`하고 설치하세요. 이미 설치되어 있다는 안내가 뜨면 덮어쓰기를 진행합니다(규칙과 기록은 지워지지 않습니다). 새 설치본을 처음 실행할 때 옛 실행 파일을 정리하고 자동 시작 등록을 옮깁니다. 규칙과 기록은 그대로 이어집니다.
 
 ## 3. 화면 둘러보기
 
