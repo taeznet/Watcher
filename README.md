@@ -13,4 +13,4 @@
 
 ## 사용법
 
-[사용설명서](user-guide.md): 폴더와 규칙 만들기, 미리보기, 업데이트와 제거, 문제 해결
+[사용설명서](https://taeznet.github.io/Watcher/user-guide.html): 폴더와 규칙 만들기, 미리보기, 업데이트와 제거, 문제 해결
